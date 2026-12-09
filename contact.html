@@ -11,6 +11,7 @@
   <link rel="icon" href="favicon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
   <link rel="stylesheet"
     href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Montserrat:wght@500;600;700;800&display=swap">
   <style>
@@ -1691,6 +1692,17 @@
       color: var(--accent);
       font-weight: 500;
     }
+
+    #form-feedback {
+      margin-top: 14px;
+      font-size: 0.9rem;
+      line-height: 1.6;
+    }
+
+    #enquiry button:disabled {
+      opacity: 0.65;
+      cursor: not-allowed;
+    }
   </style>
   <style>
     :root {
@@ -1733,7 +1745,7 @@
       <div class="wrap">
         <div class="detail">
           <div>
-            <form id="enquiry" novalidate>
+            <!-- <form id="enquiry" novalidate>
               <div class="row2"><label for="f-name">Full name<input id="f-name" name="name" type="text" required
                     autocomplete="name"></label>
                 <label for="f-email">Email<input id="f-email" name="email" type="email" required
@@ -1786,15 +1798,113 @@
                   href="privacy.html">Privacy Policy</a>.</label>
               <div class="btn-row"><button class="btn" type="submit">Send enquiry</button></div>
               <div id="form-feedback" aria-live="polite"></div>
+            </form> -->
+
+
+            <form id="enquiry" novalidate>
+              <!-- Web3Forms Configuration -->
+              <input type="hidden" name="access_key" value="15e75f2b-ab35-4a31-a092-40d89f9f54cf">
+              <input type="hidden" name="subject" value="New Enquiry - Medclinova Website">
+              <input type="hidden" name="from_name" value="Medclinova Website">
+
+              <!-- Honeypot Spam Protection -->
+              <input type="checkbox" name="botcheck" style="display:none;">
+
+              <div class="row2">
+                <label for="f-name">Full name
+                  <input id="f-name" name="name" type="text" required autocomplete="name">
+                </label>
+                <label for="f-email">Email
+                  <input id="f-email" name="email" type="email" required autocomplete="email">
+                </label>
+              </div>
+
+              <div class="row2">
+                <label for="f-phone">Phone or WhatsApp <small>optional</small>
+                  <input id="f-phone" name="phone" type="tel" autocomplete="tel">
+                </label>
+
+                <label for="f-role">Your role
+                  <select id="f-role" name="role" required>
+                    <option value="">Choose one</option>
+                    <option>Postgraduate student or resident</option>
+                    <option>Practising doctor or specialist</option>
+                    <option>Faculty member</option>
+                    <option>PhD scholar</option>
+                    <option>Clinical or academic researcher</option>
+                    <option>Public health or allied health researcher</option>
+                    <option>Other</option>
+                  </select>
+                </label>
+              </div>
+
+              <label for="f-inst">Institution <small>optional</small>
+                <input id="f-inst" name="institution" type="text" autocomplete="organization">
+              </label>
+
+              <div class="row2">
+                <label for="f-service">Service of interest
+                  <select id="f-service" name="service" required>
+                    <option value="">Choose one</option>
+                    <option value="Academic Medical Writing">Academic Medical Writing</option>
+                    <option value="Biostatistics & Data Analysis">Biostatistics & Data Analysis</option>
+                    <option value="Systematic Reviews & Meta-analysis">Systematic Reviews & Meta-analysis</option>
+                    <option value="Publication Support">Publication Support</option>
+                    <option value="Clinical Research Consultancy">Clinical Research Consultancy</option>
+                    <option value="Not sure yet">Not sure yet</option>
+                  </select>
+                </label>
+
+                <label for="f-stage">Project stage
+                  <select id="f-stage" name="stage" required>
+                    <option value="">Choose one</option>
+                    <option>Idea</option>
+                    <option>Protocol or synopsis</option>
+                    <option>Data collection</option>
+                    <option>Data ready for analysis</option>
+                    <option>Manuscript in progress</option>
+                    <option>Ready to submit</option>
+                    <option>Reviewer comments received</option>
+                  </select>
+                </label>
+              </div>
+
+              <label for="f-date">Target date <small>optional</small>
+                <input id="f-date" name="deadline" type="date">
+              </label>
+
+              <label for="f-details">Project details
+                <textarea id="f-details" name="details" required
+                  placeholder="Topic, study design, what you have so far, and what you need."></textarea>
+              </label>
+
+              <div class="callout">
+                <b>Privacy.</b> Do not include patient names or other identifying details in this
+                form. We will tell you how to share files securely after we reply.
+              </div>
+
+              <label class="check" for="f-consent">
+                <input id="f-consent" name="consent" type="checkbox" value="Agreed" required>
+                I agree that Medclinova may use these details to reply to my enquiry,
+                as described in the <a href="privacy.html">Privacy Policy.</a>
+
+              </label>
+
+              <div class="btn-row">
+                <button class="btn" type="submit">Send enquiry</button>
+              </div>
+
+              <!-- <div id="form-feedback" aria-live="polite"></div> -->
             </form>
+
           </div>
           <aside class="side">
             <div class="panel">
               <h3>Contact information</h3>
               <ul>
-                <li><b>Email</b><br><span class="ph">[Official business email]</span></li>
-                <li><b>Phone / WhatsApp</b><br><span class="ph">[Business contact number]</span></li>
-                <li><b>Website</b><br><span class="ph">[Domain name]</span></li>
+                <li><b>Email</b><br><span class="ph"> info@medclinova.com</span></li>
+                <li><b>Phone / WhatsApp</b><br><span class="ph">9178097144</span></li>
+                <li><b>Website</b><br><span class="ph">medclinova.com</span></li>
                 <li><b>Location</b><br>India</li>
               </ul>
             </div>
@@ -2135,6 +2245,247 @@ Edit the KB array below to change or add answers. */
         form.addEventListener("submit", function (e) { e.preventDefault(); var v = input.value; input.value = ""; ask(v); });
       })();
   </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+
+
+  <script>
+    // ==========================================
+    // MEDCLINOVA - WEB3FORMS + TOASTIFY
+    // ==========================================
+
+    const enquiryForm = document.getElementById("enquiry");
+
+    // ==========================================
+    // TOAST NOTIFICATION FUNCTION
+    // ==========================================
+
+    function showToast(message, type = "success") {
+
+      const styles = {
+        success: {
+          background: "#15803d",
+          icon: "✓"
+        },
+        error: {
+          background: "#dc2626",
+          icon: "✕"
+        },
+        warning: {
+          background: "#d97706",
+          icon: "!"
+        }
+      };
+
+      const config = styles[type] || styles.success;
+
+      Toastify({
+        text: `${config.icon}  ${message}`,
+        duration: 4000,
+        gravity: "top",
+        position: "right",
+        close: true,
+        stopOnFocus: true,
+        style: {
+          background: config.background,
+          borderRadius: "8px",
+          boxShadow: "0 4px 15px rgba(0,0,0,0.15)",
+          fontSize: "14px",
+          padding: "14px 18px"
+        }
+      }).showToast();
+    }
+
+
+    // ==========================================
+    // FORM SUBMISSION
+    // ==========================================
+
+    if (enquiryForm) {
+
+      enquiryForm.addEventListener("submit", async function (e) {
+
+        e.preventDefault();
+
+        // ----------------------------------------
+        // VALIDATION
+        // ----------------------------------------
+
+        const requiredFields = [
+          {
+            id: "f-name",
+            message: "Please enter your full name."
+          },
+          {
+            id: "f-email",
+            message: "Please enter a valid email address."
+          },
+          {
+            id: "f-role",
+            message: "Please select your professional role."
+          },
+          {
+            id: "f-service",
+            message: "Please select a service of interest."
+          },
+          {
+            id: "f-stage",
+            message: "Please select your project stage."
+          },
+          {
+            id: "f-details",
+            message: "Please provide your project details."
+          }
+        ];
+
+        for (const field of requiredFields) {
+
+          const input = document.getElementById(field.id);
+
+          if (!input || !input.value.trim()) {
+
+            showToast(field.message, "warning");
+
+            if (input) input.focus();
+
+            return;
+          }
+
+          if (!input.checkValidity()) {
+
+            showToast(
+              field.id === "f-email"
+                ? "Please enter a valid email address."
+                : "Please check the entered information.",
+              "warning"
+            );
+
+            input.focus();
+
+            return;
+          }
+        }
+
+
+        // ----------------------------------------
+        // PRIVACY CONSENT VALIDATION
+        // ----------------------------------------
+
+        const consent = document.getElementById("f-consent");
+
+        if (!consent || !consent.checked) {
+
+          showToast(
+            "Please accept the Privacy Policy before submitting.",
+            "warning"
+          );
+
+          if (consent) consent.focus();
+
+          return;
+        }
+
+
+        // ----------------------------------------
+        // BUTTON LOADING STATE
+        // ----------------------------------------
+
+        const submitBtn = enquiryForm.querySelector(
+          'button[type="submit"]'
+        );
+
+        const originalText = submitBtn.textContent;
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Sending...";
+
+
+        // ----------------------------------------
+        // WEB3FORMS API SUBMISSION
+        // ----------------------------------------
+
+        try {
+
+          const formData = new FormData(enquiryForm);
+
+          // Keep honeypot empty
+          formData.set("botcheck", "");
+
+          const response = await fetch(
+            "https://api.web3forms.com/submit",
+            {
+              method: "POST",
+
+              headers: {
+                "Content-Type": "application/json",
+                Accept: "application/json"
+              },
+
+              body: JSON.stringify(
+                Object.fromEntries(formData.entries())
+              )
+            }
+          );
+
+          const result = await response.json();
+
+
+          // ----------------------------------------
+          // SUCCESS RESPONSE
+          // ----------------------------------------
+
+          if (response.ok && result.success) {
+
+            showToast(
+              "Your enquiry has been submitted successfully! We'll contact you soon.",
+              "success"
+            );
+
+            enquiryForm.reset();
+
+          } else {
+
+            throw new Error(
+              result.message || "Unable to submit your enquiry."
+            );
+          }
+
+        }
+
+
+        // ----------------------------------------
+        // ERROR HANDLING
+        // ----------------------------------------
+
+        catch (error) {
+
+          console.error("Medclinova form error:", error);
+
+          showToast(
+            "Sorry! Something went wrong. Please try again later.",
+            "error"
+          );
+
+        }
+
+
+        // ----------------------------------------
+        // RESTORE BUTTON
+        // ----------------------------------------
+
+        finally {
+
+          submitBtn.disabled = false;
+          submitBtn.textContent = originalText;
+
+        }
+
+      });
+
+    }
+
+  </script>
+
 </body>
 
 </html>
