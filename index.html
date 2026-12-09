@@ -507,6 +507,13 @@
       padding: 16px 16px 10px;
     }
 
+    .banner {
+      background: transparent;
+      filter: hue-rotate(320deg);
+      transform: scaleX(-1);
+
+    }
+
     .plot-card figcaption {
       font-family: var(--f-mono);
       font-size: 0.7rem;
@@ -1607,6 +1614,8 @@
           </svg>
           <figcaption>Illustration of a meta-analysis forest plot. Values are examples, not real data.</figcaption>
         </figure> -->
+
+        <img src="./sidebanner.png" class="banner" alt="">
       </div>
     </section>
     <section class="sec ">
@@ -1631,7 +1640,12 @@
       <div class="wrap">
         <div class="sec-head"><span class="eyebrow">Our services</span>
           <h2>Five services, one connected workflow</h2>
-          <p>Use one service on its own, or combine them across the life of a project.</p>
+          <!-- <p>Use one service on its own, or combine them across the life of a project.</p> -->
+
+          <p>
+            From developing your research idea to preparing your manuscript for publication, access the scientific
+            expertise and support you need at every stage of your research journey.
+          </p>
         </div>
         <div class="grid g3">
           <article class="card"><svg class="svc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -1711,7 +1725,7 @@
           <p>These eight stages describe how a study moves from an idea to a published paper. We can join at any one of
             them.</p>
         </div>
-        <ol class="stages">
+        <!-- <ol class="stages">
           <li><b>Research idea and topic refinement</b><span>Turn a clinical observation into a focused topic.</span>
           </li>
           <li><b>Research question and protocol</b><span>Define PICO, hypotheses and a written protocol.</span></li>
@@ -1725,7 +1739,49 @@
           </li>
           <li><b>Journal selection and submission support</b><span>Match the paper to a suitable journal and
               submit.</span></li>
+        </ol> -->
+
+        <ol class="stages">
+          <li>
+            <b>Research Idea, Research Gap & Feasibility</b>
+            <span>Refine clinical observations into focused, feasible and meaningful research topics.</span>
+          </li>
+          <li>
+            <b>Research Question & Protocol Development</b>
+            <span>Formulate PICO/PECO-based questions, hypotheses and a written research protocol.</span>
+          </li>
+          <li>
+            <b>Objectives & Methodology</b>
+            <span>Define clear primary and secondary objectives and plan the study methodology, including study design,
+              variables, outcome measures, eligibility criteria and sampling strategy.</span>
+          </li>
+          <li>
+            <b>Sample Size & Data Collection Planning</b>
+            <span>Justify sample size, develop CRFs and data collection tools, and plan ethical and regulatory
+              requirements.</span>
+          </li>
+          <li>
+            <b>Data Management & Statistical Analysis</b>
+            <span>Clean, code, validate and analyse research data using appropriate statistical methods and reproducible
+              workflows.</span>
+          </li>
+          <li>
+            <b>Result Interpretation and Discussion</b>
+            <span>Interpret key findings, relate them to existing evidence, discuss implications and limitations, and
+              draw clinically relevant conclusions.</span>
+          </li>
+          <li>
+            <b>Manuscript Development & Scientific Editing</b>
+            <span>Prepare and refine manuscripts in accordance with appropriate reporting guidelines and publication
+              standards.</span>
+          </li>
+          <li>
+            <b>Journal Selection, Submission & Publication Support</b>
+            <span>Identify suitable journals, verify indexing, prepare submission documents and support manuscript
+              revision.</span>
+          </li>
         </ol>
+
       </div>
     </section>
     <section class="sec alt">
@@ -1738,7 +1794,7 @@
             <div class="btn-row"><a class="btn ghost" href="process.html">See how we work</a></div>
           </div>
           <div>
-            <ul class="ticks">
+            <!-- <ul class="ticks">
               <li>Medical and clinical research specialisation.</li>
               <li>Methodology-driven scientific support.</li>
               <li>Access to subject-specific research expertise.</li>
@@ -1746,6 +1802,16 @@
               <li>Structured quality assurance.</li>
               <li>Researcher-centred collaboration.</li>
               <li>Transparent project scope and deliverables.</li>
+            </ul> -->
+
+            <ul class="ticks">
+              <li>Specialised Medical Research Expertise.</li>
+              <li>Methodology-Driven Approach.</li>
+              <li>Evidence-Based Statistical Support.</li>
+              <li>Multidisciplinary Research Perspective.</li>
+              <li>Commitment to Research Integrity.</li>
+              <li>Confidentiality and Data Responsibility.</li>
+              <li>Defined Deliverables and Quality Review.</li>
             </ul>
           </div>
         </div>
@@ -1778,7 +1844,7 @@
             <ul class="ticks">
               <li>Medical postgraduate students and residents.</li>
               <li>Practising doctors and specialists.</li>
-              <li>Medical college faculty.</li>
+              <!-- <li>Medical college faculty.</li> -->
               <li>Clinical and academic researchers.</li>
               <li>PhD scholars in healthcare disciplines.</li>
               <li>Public health and allied health researchers.</li>
@@ -1819,8 +1885,8 @@
             <li><a href="about.html">About Us</a></li>
             <li><a href="services.html">Our Services</a></li>
             <li><a href="resources.html">Research Resources</a></li>
-            <li><a href="portfolio.html">Portfolio</a></li>
-            <li><a href="team.html">Team</a></li>
+            <!-- <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="team.html">Team</a></li> -->
             <li><a href="contact.html">Contact Us</a></li>
           </ul>
         </div>
@@ -1840,8 +1906,8 @@
             <li><a href="ethics.html">Ethics &amp; Authorship</a></li>
             <li><a href="privacy.html">Privacy Policy</a></li>
             <li><a href="terms.html">Terms and Conditions</a></li>
-            <li><a href="confidentiality.html">Confidentiality Policy</a></li>
-            <li><a href="revision-policy.html">Service and Revision Policy</a></li>
+            <!-- <li><a href="confidentiality.html">Confidentiality Policy</a></li>
+            <li><a href="revision-policy.html">Service and Revision Policy</a></li> -->
           </ul>
         </div>
       </div>
@@ -2069,7 +2135,8 @@ Edit the KB array below to change or add answers. */
         var fab = document.createElement("button");
         fab.type = "button"; fab.className = "chat-fab"; fab.id = "chat-fab";
         fab.setAttribute("aria-label", "Open chat assistant"); fab.setAttribute("aria-expanded", "false"); fab.setAttribute("aria-controls", "chat-panel");
-        fab.innerHTML = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 11h7M8.5 14h4"/></svg><span>Ask us</span>';
+        fab.innerHTML = '<svg width="22" height="22" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M22 16a2 2 0 0 1-2-2V4h-2a2 2 0 0 1 0-4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2Z"        fill="#fff"/> <circle cx="41" cy="29" r="5" fill="#fff"/> <path d="M41 36a7 7 0 1 1 7-7 7 7 0 0 1-7 7Zm0-10a3 3 0 1 0 3 3 3 3 0 0 0-3-3Z" fill="#fff"/><path d="M2 16a2 2 0 0 1-2-2V2a2 2 0 0 1 2-2h4a2 2 0 0 1 0 4H4v10a2 2 0 0 1-2 2Z" fill="#fff"/><path d="M12 26A12 12 0 0 1 0 14a2 2 0 0 1 4 0 8 8 0 1 0 16 0 2 2 0 0 1 4 0 12 12 0 0 1-12 12Z" fill="#fff"/><path d="M37 48H16a6 6 0 0 1-6-6V25h4v17a2 2 0 0 0 2 2h21a2 2 0 0 0 2-2v-8h4v8a6 6 0 0 1-6 6Z" fill="#fff"/></svg><span>Ask us</span>';
+        //fab.innerHTML = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M8.5 11h7M8.5 14h4"/></svg><span>Ask us</span>';
 
         var panel = document.createElement("section");
         panel.id = "chat-panel"; panel.className = "chat-panel"; panel.hidden = true;
