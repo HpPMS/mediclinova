@@ -1825,7 +1825,7 @@
           <ul>
             <li><a href="service-medical-writing.html">Academic Medical Writing</a></li>
             <li><a href="service-biostatistics.html">Biostatistics & Data Analysis</a></li>
-            <li><a href="service-systematic-reviews.html">Systematic Reviews & Meta-analysis</a></li>
+            <li><a href="service-systematic-reviews.html">Systematic Review & Meta-analysis</a></li>
             <li><a href="service-publication-support.html">Publication Support</a></li>
             <li><a href="service-clinical-consultancy.html">Clinical Research Consultancy</a></li>
           </ul>
@@ -1883,7 +1883,7 @@
         protocol: { t: "Clinical Research Consultancy", why: "Protocol development, case report forms, consent documents and ethics committee submissions.", links: [["Clinical Research Consultancy", "service-clinical-consultancy.html"]] },
         sample: { t: "Biostatistics & Data Analysis", why: "Sample size calculation and a data collection plan, ideally reviewed alongside your protocol.", links: [["Biostatistics & Data Analysis", "service-biostatistics.html"], ["Clinical Research Consultancy", "service-clinical-consultancy.html"]] },
         data: { t: "Biostatistics & Data Analysis", why: "Data cleaning, the right statistical tests, interpretation and publication-quality tables and figures.", links: [["Biostatistics & Data Analysis", "service-biostatistics.html"]] },
-        review: { t: "Systematic Reviews & Meta-analysis", why: "Protocol, search strategy, screening, risk-of-bias assessment and meta-analysis.", links: [["Systematic Reviews & Meta-analysis", "service-systematic-reviews.html"]] },
+        review: { t: "Systematic Review & Meta-analysis", why: "Protocol, search strategy, screening, risk-of-bias assessment and meta-analysis.", links: [["Systematic Review & Meta-analysis", "service-systematic-reviews.html"]] },
         write: { t: "Academic Medical Writing", why: "Manuscript drafting support and scientific editing, usually after the analysis is complete.", links: [["Academic Medical Writing", "service-medical-writing.html"], ["Biostatistics & Data Analysis", "service-biostatistics.html"]] },
         submit: { t: "Publication Support", why: "Journal selection, formatting, reference management and submission documents.", links: [["Publication Support", "service-publication-support.html"]] },
         reviewer: { t: "Publication Support", why: "Structured, point-by-point responses to reviewer comments, with statistical or methodological support where needed.", links: [["Publication Support", "service-publication-support.html"], ["Biostatistics & Data Analysis", "service-biostatistics.html"]] },
@@ -1968,7 +1968,7 @@
           var names = {
             "service-medical-writing.html": "Academic Medical Writing",
             "service-biostatistics.html": "Biostatistics & Data Analysis",
-            "service-systematic-reviews.html": "Systematic Reviews & Meta-analysis",
+            "service-systematic-reviews.html": "Systematic Review & Meta-analysis",
             "service-publication-support.html": "Publication Support",
             "service-clinical-consultancy.html": "Clinical Research Consultancy"
           };
@@ -2013,14 +2013,14 @@ Edit the KB array below to change or add answers. */
         function real(v) { return v && v.charAt(0) !== "["; }
         var emailTxt = real(RS.email) ? RS.email : "the email address on our Contact page";
 
-        var SERVICES_LINKS = [["Academic Medical Writing", "service-medical-writing"], ["Biostatistics & Data Analysis", "service-biostatistics"], ["Systematic Reviews & Meta-analysis", "service-systematic-reviews"], ["Publication Support", "service-publication-support"], ["Clinical Research Consultancy", "service-clinical-consultancy"]];
+        var SERVICES_LINKS = [["Academic Medical Writing", "service-medical-writing"], ["Biostatistics & Data Analysis", "service-biostatistics"], ["Systematic Review & Meta-analysis", "service-systematic-reviews"], ["Publication Support", "service-publication-support"], ["Clinical Research Consultancy", "service-clinical-consultancy"]];
 
         var KB = [
           { k: ["hello", "hi", "hey", "good morning", "good evening", "namaste"], a: "Hello! I can answer questions about Medclinova's services, process, confidentiality and how to get started. What would you like to know?" },
           { k: ["service", "offer", "what do you do", "help with", "provide", "support"], a: "We offer five services: academic medical writing, biostatistics and data analysis, systematic reviews and meta-analysis, publication support, and clinical research consultancy. You can use one on its own or combine them.", l: SERVICES_LINKS },
           { k: ["writing", "manuscript", "edit", "case report", "article", "review article", "language"], a: "Our medical writing service covers scientific manuscript editing, thesis writing support, case reports, case series, original research articles, review articles and academic document development support. You remain the author and are responsible for the content.", l: [["Academic Medical Writing", "service-medical-writing"]] },
           { k: ["statistic", "spss", "sample size", "data analysis", "regression", "biostat", "analysis", "p value", "r software"], a: "We support sample size calculation, data management, statistical analysis in SPSS or R, interpretation of results, and publication-quality tables and figures. Please send de-identified data only.", l: [["Biostatistics & Data Analysis", "service-biostatistics"]] },
-          { k: ["systematic", "meta-analysis", "meta analysis", "prisma", "prospero", "risk of bias", "search strategy"], a: "Yes. We support evidence synthesis, PICO-based question formulation, protocol development and PROSPERO registration, systematic searches across PubMed, Scopus, Embase and Web of Science, Rayyan-based screening, data extraction, risk-of-bias assessment, and meta-analysis in R/RStudio with forest plots, funnel plots, heterogeneity, sensitivity and subgroup analyses.", l: [["Systematic Reviews & Meta-analysis", "service-systematic-reviews"]] },
+          { k: ["systematic", "meta-analysis", "meta analysis", "prisma", "prospero", "risk of bias", "search strategy"], a: "Yes. We support evidence synthesis, PICO-based question formulation, protocol development and PROSPERO registration, systematic searches across PubMed, Scopus, Embase and Web of Science, Rayyan-based screening, data extraction, risk-of-bias assessment, and meta-analysis in R/RStudio with forest plots, funnel plots, heterogeneity, sensitivity and subgroup analyses.", l: [["Systematic Review & Meta-analysis", "service-systematic-reviews"]] },
           { k: ["journal", "submission", "submit", "reviewer", "revision", "format", "reference", "publication support"], a: "Publication support includes journal selection and indexing verification, manuscript formatting, reference management, cover letter preparation, submission documentation, reporting guideline compliance, reviewer response preparation and manuscript revision support.", l: [["Publication Support", "service-publication-support"]] },
           { k: ["protocol", "synopsis", "ethics", "ethical", "crf", "case report form", "study design", "consent", "idea", "topic"], a: "Our clinical research consultancy covers research question formulation, study design, protocol development, sample size calculation, sampling strategy, case record forms (CRFs), data collection tools, statistical analysis planning and research ethics documentation support. You can also come to us with only a research idea.", l: [["Clinical Research Consultancy", "service-clinical-consultancy"]] },
           { k: ["thesis", "md", "ms ", "dnb", "dissertation", "postgraduate", "pg "], a: "Yes. For MD, MS and DNB theses we provide research methodology consultation, statistical analysis, scientific editing, formatting and publication-related support. The thesis remains your own work.", l: [["Ethics & Authorship", "ethics"], ["Request a consultation", "contact"]] },
